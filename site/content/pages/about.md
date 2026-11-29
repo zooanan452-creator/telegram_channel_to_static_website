@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**6.9 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**7.0 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**210 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 6.4 MB
-- **文本** 430 KB
+- **图片** 6.6 MB
+- **文本** 427 KB
 - **其他** 31.7 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [127 KB — 02.jpg](@/posts/2026-11-24-30422/index.md "美国司法部发文，已正式提交民事没收起诉书，来追回此前被朝鲜黑客盗取的币安资金。 涉及对象是超过 11 亿美元的稳定币，当时这笔钱在链上被冻结，但原地址控制仍在黑客手里，没法直接转走。 因此发行方已同意在法院下达没收令后，自愿发行新等额的稳定币，转交给美国政府。")
 - [127 KB — 01.jpg](@/posts/2026-11-27-30490/index.md "习近平与特朗普深圳会晤6天后，美国提出方案对所有输美中国商品征收最高40%关税 11月19日，习近平在深圳会见特朗普时说，中美关系“总体稳定向好”。美国当地时间11月25日，美国贸易代表办公室公布对华关税提案。 如果美方认为，双方谈判未能充分解决这次调查涉及的制造业产能过剩问题，将考虑对所有输美中国商品征收最高40%的关税。 美方列出九项它认为助长中国产能过剩的做法，包括补贴制造业、以优惠条件扶持国企、强制技术转让和劳动保障不足。 美国贸易代表格里尔在公告中说，习近平早已认识到产能过剩对全球经济的威胁，但多年来，国际会议上的表态始终没有带来改变。")
 
-生成耗时 **14s**。
+生成耗时 **13s**。
 
-最后更新 **2026-11-29 14:41 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/46274044024)
+最后更新 **2026-11-29 23:26 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/46323202701)
 
 
 
