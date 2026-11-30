@@ -13,10 +13,7 @@ tg_url = "https://t.me/pelosi3/30358"
 next_id = 30359
 next_title = ""
 next_body = "看到帖子讨论说，anthropic 上市敲钟的音乐很诡异，配合上 Dario 和一致的鼓掌，有一种 AI 生成视频的诡异感"
-prev_id = 30357
-prev_title = ""
-prev_body = "各位金主请注意，\n若您想在本频道投放广告，\n请按照三个简单的步骤操作：\n1) 注册：\n2) 以便捷的方式充值\n3) 创建广告帖子\n如果您的帖子主题适合我们的频道，我们将很乐意发布。"
-views = 5940
+views = 5950
 ids = [30358]
 +++
 
