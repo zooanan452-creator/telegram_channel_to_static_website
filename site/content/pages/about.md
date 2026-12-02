@@ -28,15 +28,15 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**7.8 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**8.0 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**238 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 7.4 MB
-- **文本** 397 KB
-- **其他** 27.6 KB
+- **图片** 7.5 MB
+- **文本** 418 KB
+- **其他** 28.2 KB
 
 最大的文件：
 
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [120 KB — 6084861059840808278_1416742117_460002646.jpg](@/posts/2026-11-30-30554/index.md)
 - [119 KB — 03.jpg](@/posts/2026-11-27-30490/index.md "习近平与特朗普深圳会晤6天后，美国提出方案对所有输美中国商品征收最高40%关税 11月19日，习近平在深圳会见特朗普时说，中美关系“总体稳定向好”。美国当地时间11月25日，美国贸易代表办公室公布对华关税提案。 如果美方认为，双方谈判未能充分解决这次调查涉及的制造业产能过剩问题，将考虑对所有输美中国商品征收最高40%的关税。 美方列出九项它认为助长中国产能过剩的做法，包括补贴制造业、以优惠条件扶持国企、强制技术转让和劳动保障不足。 美国贸易代表格里尔在公告中说，习近平早已认识到产能过剩对全球经济的威胁，但多年来，国际会议上的表态始终没有带来改变。")
 
-生成耗时 **15s**。
+生成耗时 **12s**。
 
-最后更新 **2026-12-01 08:00 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/46602870519)
+最后更新 **2026-12-02 09:37 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/46852615224)
 
 
 
