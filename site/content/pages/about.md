@@ -28,15 +28,15 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**7.9 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**8.2 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**238 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 7.5 MB
-- **文本** 415 KB
-- **其他** 27.0 KB
+- **图片** 7.8 MB
+- **文本** 413 KB
+- **其他** 26.4 KB
 
 最大的文件：
 
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [120 KB — 6082609260027123055_1416217829_460002671.jpg](@/posts/2026-11-30-30537/index.md "今天新华社刊文称，“稳住市场，就是稳住预期”，资本市场是社会预期的“风向标”。 解释上周国常会为何提出“资本市场事关经济发展大局”。 高层目前倾向于把资本市场当作“稳预期”的抓手，也是稳预期成果的量化指标。 毕竟玩A股的这帮人怎么也是中产为主，是这部分人掌握着社会舆论的最大话语权")
 - [120 KB — 6084861059840808278_1416742117_460002646.jpg](@/posts/2026-11-30-30554/index.md)
 
-生成耗时 **12s**。
+生成耗时 **13s**。
 
-最后更新 **2026-12-04 09:22 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/47305650845)
+最后更新 **2026-12-04 20:00 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/47413777829)
 
 
 
