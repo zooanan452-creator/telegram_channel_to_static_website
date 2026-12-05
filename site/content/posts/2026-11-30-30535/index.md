@@ -16,7 +16,7 @@ next_body = "黄仁勋重返英伟达后将面对国会质询，国家安全、�
 prev_id = 30534
 prev_title = ""
 prev_body = "已老实"
-views = 4880
+views = 4900
 ids = [30535]
 +++
 

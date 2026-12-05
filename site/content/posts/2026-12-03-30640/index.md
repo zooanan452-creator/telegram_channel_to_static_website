@@ -16,7 +16,7 @@ next_body = "马斯克与 Sam Altman 这是世纪大和解了？\n在今年 8 �
 prev_id = 30639
 prev_title = ""
 prev_body = "据Axios：美国众议院外交事务委员会主席马斯特表示，英伟达丑闻远不止涉及首席执行官黄仁勋个人的风波，其影响已延伸至特朗普政府。"
-views = 4720
+views = 4790
 ids = [30640]
 +++
 

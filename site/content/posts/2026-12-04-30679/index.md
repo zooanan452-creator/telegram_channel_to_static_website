@@ -17,7 +17,7 @@ next_body = "【报道：伊朗相关黑客窃取美国囚犯数据，向监狱�
 prev_id = 30678
 prev_title = ""
 prev_body = "中国古代神话之狗吐人言"
-views = 3970
+views = 4470
 ids = [30679, 30680]
 +++
 
