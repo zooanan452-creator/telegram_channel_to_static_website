@@ -17,9 +17,7 @@ next_body = "SK海力士加倍回购“护盘”韩股，剩余资金还能撑�
 prev_id = 30538
 prev_title = ""
 prev_body = "狂言斩首高市的薛剑要送中了"
-views = 4440
-forwarded_from = "APPDO的互联网记忆"
-forwarded_from_url = "https://t.me/appdopic/4590"
+views = 4460
 ids = [30539]
 +++
 

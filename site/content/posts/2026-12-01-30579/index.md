@@ -17,7 +17,7 @@ next_body = "11 月 19 日财神庙索道挂了，维修。\n11 月 26 日天下
 prev_id = 30578
 prev_title = ""
 prev_body = "梳理了下，发现过去 5 - 6 天 Anthropic 股价\n与 Anthropic 引发的密码学攻破威胁论传播\n居然是正关联的。。这让人不得不怀疑"
-views = 4440
+views = 4460
 ids = [30579, 30580, 30581]
 +++
 
