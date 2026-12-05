@@ -17,7 +17,7 @@ next_body = "咱们简单聊聊，如果地方财政持续困难，如果真的�
 prev_id = 30571
 prev_title = ""
 prev_body = "昨日宽基ETF净流出157亿\n『汪汪队』开始做T了"
-views = 4890
+views = 4910
 ids = [30573, 30574, 30575]
 +++
 

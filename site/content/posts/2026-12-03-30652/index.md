@@ -16,7 +16,7 @@ next_body = ""
 prev_id = 30651
 prev_title = ""
 prev_body = "比特币日内跌幅达10%，现已跌破54000美元。"
-views = 4780
+views = 4890
 ids = [30652]
 +++
 

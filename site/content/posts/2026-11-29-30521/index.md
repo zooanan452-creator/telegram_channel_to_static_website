@@ -17,7 +17,7 @@ next_body = "【AI交易退潮之际，新兴市场债券展现抗跌韧性】\n
 prev_id = 30520
 prev_title = ""
 prev_body = ""
-views = 5140
+views = 5160
 ids = [30521, 30522]
 +++
 

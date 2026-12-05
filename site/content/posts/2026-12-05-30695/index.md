@@ -10,10 +10,13 @@ days = ["2026-12-05"]
 id = 30695
 day = "2026-12-05"
 tg_url = "https://t.me/pelosi3/30695"
+next_id = 30696
+next_title = ""
+next_body = "💅"
 prev_id = 30694
 prev_title = ""
 prev_body = "美国总统特朗普：很高兴宣布，我们的美国驻联合国大使迈克尔·沃尔兹将出任白宫新闻秘书。"
-views = 535
+views = 2920
 ids = [30695]
 +++
 
