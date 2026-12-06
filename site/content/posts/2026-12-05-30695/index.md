@@ -16,7 +16,7 @@ next_body = "💅"
 prev_id = 30694
 prev_title = ""
 prev_body = "美国总统特朗普：很高兴宣布，我们的美国驻联合国大使迈克尔·沃尔兹将出任白宫新闻秘书。"
-views = 4050
+views = 4970
 ids = [30695]
 +++
 

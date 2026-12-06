@@ -17,7 +17,7 @@ next_body = "英伟达和黄仁勋麻烦了!\n众议院重磅爆料:\n1)Mellanox
 prev_id = 30641
 prev_title = ""
 prev_body = "马斯克与 Sam Altman 这是世纪大和解了？\n在今年 8 月，SpaceX 收购了 AI 编程工具 Cursor。随后 OpenAI 立刻宣布要终止给 Cursor 供应 GPT 模型，原因是他们指责，马斯克旗下的公司有违约前科。\n他们怕马斯克乱用它的模型，比如拿 Astra 生成的内容去训练自家的 AI。\n而之后马斯克还在 X 上，大骂 OpenAI 的老板 Sam Altman，就是个骗子和混蛋。\n于是当时不少人，将两人的矛盾从早年马斯克当 OpenAI 联合创始人，与 Sam Altman 闹冲突，升级到了生死对立的程度，认定接下来两家不会有任何接触。\n但谁也没想到，这次 OpenAI 竟宣布和 SpaceX 谈妥了。OpenAI 的模型，包括最新的 GPT 6 Astra，会继续放在马斯克旗下的编程工具 Grok Build 里给开发者用，原本要断供的事不了了之。"
-views = 4810
+views = 4890
 ids = [30642]
 +++
 

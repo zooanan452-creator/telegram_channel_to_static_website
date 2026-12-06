@@ -16,7 +16,7 @@ next_body = "【白宫官员：卢特尼克将就英伟达问题出席参议院�
 prev_id = 30628
 prev_title = ""
 prev_body = "据福克斯新闻：英伟达CEO黄仁勋周三现身国会山。"
-views = 5560
+views = 5620
 ids = [30629]
 +++
 
