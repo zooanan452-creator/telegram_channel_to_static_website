@@ -16,7 +16,7 @@ next_body = "Elon Musk于12月1日接受了Tablet Studios的最新专访，话�
 prev_id = 30658
 prev_title = ""
 prev_body = "很显然，Cloudflare 和 Anthropic 这两家公司\n一边在传播 AI 攻破新技术威胁论\n一边在兜售自家的新服务，并抬高股价"
-views = 4640
+views = 4700
 ids = [30660]
 +++
 
