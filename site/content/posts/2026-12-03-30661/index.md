@@ -16,7 +16,7 @@ next_body = "美国11月28日当周初请失业金人数降至18.1万，为1969�
 prev_id = 30660
 prev_title = ""
 prev_body = ""
-views = 5400
+views = 5490
 ids = [30661]
 +++
 
