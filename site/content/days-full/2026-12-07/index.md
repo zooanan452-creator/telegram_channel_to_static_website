@@ -5,5 +5,6 @@ template = "day_full.html"
 
 [extra]
 day = "2026-12-07"
+newer_day = "2026-12-08"
 older_day = "2026-12-06"
 +++

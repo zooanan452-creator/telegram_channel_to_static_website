@@ -16,7 +16,7 @@ next_body = "2026年快过去了，不知道你们今年什么感觉。\n我有�
 prev_id = 30688
 prev_title = ""
 prev_body = "随着早间比特币跌至 45000，以太坊 1420 美元后\nTom Lee、Michael Saylor、Simon Gerovich，这三位的公司持仓亏损，还在进一步扩大"
-views = 5450
+views = 5550
 ids = [30689]
 +++
 
