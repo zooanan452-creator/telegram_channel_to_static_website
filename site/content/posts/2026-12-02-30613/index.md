@@ -16,7 +16,7 @@ next_body = "美国选民要求政治变革，民主党却继续选择76岁的�
 prev_id = 30611
 prev_title = ""
 prev_body = "黄仁勋回归后国会复仇版穿搭\nGemini 给的指向是 Carl Gross 夹克 CG Ruben\n179.95 欧元，约合 1300 人民币\n感觉比他之前穿的黑色皮衣，帅气不少"
-views = 5390
+views = 5400
 ids = [30613]
 +++
 
