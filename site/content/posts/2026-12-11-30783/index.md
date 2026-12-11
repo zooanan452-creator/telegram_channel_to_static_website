@@ -17,7 +17,7 @@ next_body = "高盛对中央经济工作会议预判偏谨慎（预计2027年增
 prev_id = 30781
 prev_title = ""
 prev_body = "就没一个人觉得不太对么？Anthropic 的老板 Dario Amodei 说，他在做重大决策时，喜欢把决定讲给自家的马，而且马的反应会影响他的决策，效果出奇的好。"
-views = 1130
+views = 3220
 ids = [30783]
 +++
 

@@ -16,7 +16,7 @@ next_body = "“有仲裁记录就是高危人员”\n近日，一位网友晒�
 prev_id = 30729
 prev_title = ""
 prev_body = ""
-views = 4720
+views = 4820
 ids = [30730]
 +++
 

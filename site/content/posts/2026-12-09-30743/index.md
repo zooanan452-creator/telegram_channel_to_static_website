@@ -16,7 +16,7 @@ next_body = "【特朗普将赴佛州海湖庄园度过假期 停留23天创纪�
 prev_id = 30742
 prev_title = ""
 prev_body = "突发：众议员亚历山德里娅·奥卡西奥-科尔特斯（Alexandria Ocasio-Cortez）已正式宣布将在纽约州竞选联邦参议员，寻求接替即将退休的参议员查克·舒默（Chuck Schumer）。"
-views = 4580
+views = 4770
 ids = [30743]
 +++
 
