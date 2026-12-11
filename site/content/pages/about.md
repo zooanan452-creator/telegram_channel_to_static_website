@@ -20,7 +20,7 @@ template = "page.html"
 信息分享不易,欢迎大佬打赏，USDT 投喂地址:  
 TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
-**72.7K** subscribers · **13.4K** images · **3.1K** videos · **33** files · **1.72K** links
+**72.6K** subscribers · **13.4K** images · **3.1K** videos · **33** files · **1.72K** links
 
 🎧 Podcast: [audio](https://zooanan452-creator.github.io/telegram_channel_to_static_website/podcast.xml) · [video](https://zooanan452-creator.github.io/telegram_channel_to_static_website/video-podcast.xml)
 
@@ -28,18 +28,20 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**6.6 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**6.2 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**238 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 6.1 MB
-- **文本** 458 KB
+- **图片** 5.8 MB
+- **文本** 481 KB
 - **其他** 22.4 KB
 
 最大的文件：
 
+- [151 KB — 6113808860242973936_1423482052_460002544.jpg](@/posts/2026-12-11-30788/index.md "美国得克萨斯州出于对美国法币的不信任，动用应急储备基金购买334根、合共5亿美元的金条。这也是得州在近代史上首次以本州名义持有实物黄金。 得州财政主计长哈芬斯表示，“我不信任美国的法定货币，其他人也不应该信任。得克萨斯州需要一份保险，这些黄金将有助于在货币贬值时保护得克萨斯州居民。”")
+- [146 KB — 01.jpg](@/posts/2026-12-11-30781/index.md "就没一个人觉得不太对么？Anthropic 的老板 Dario Amodei 说，他在做重大决策时，喜欢把决定讲给自家的马，而且马的反应会影响他的决策，效果出奇的好。")
 - [139 KB — 01.jpg](@/posts/2026-12-08-30738/index.md "果然，这次是政府有意引进特斯拉 FSD，进入中国市场。乘联分会秘书长崔东树表示，国内的汽车辅助驾驶已经很成熟，但各家车企都说自己是第一梯队，宣传多实测少。 特斯拉的辅助驾驶 FSD 这次进入中国本土，将起到鲶鱼效应，倒逼行业比拼真实体验。")
 - [132 KB — 6109407274678818493_1422457228_460003005.jpg](@/posts/2026-12-09-30745/index.md "Trump在美联储议息会议前夜通过Truthsocial发表了致美联储委员会成员的一封公开信。 致美联储委员会各位成员： 这些数字对美利坚合众国来说是不可持续的。那些支付远低于美国利率的国家，其成功恰恰是由美国赋予和允许的。这简直荒谬，而且极其不公平！只要我大笔一挥，他们就都无法继续经营，他们的盈余也将消失。 美国理应享有全世界所有国家中最低的利率，而过去也曾经如此。 每当我们公布良好的经济数据、创造财富时，这些财富就会因为利率上升而立即被夺走。情况本应恰恰相反。当我们经济表现良好时，我们的信用就会变得更好，利率应该下降，而不是上升。 仅凭这一点，就能让我们实现巨额财政盈余，并用这些盈余迅速偿…")
 - [126 KB — 01.jpg](@/posts/2026-12-04-30672/index.md "界面新闻确认，近期闲鱼、转转等出售二手物品，被追加纳税的，普遍对象为高于原物品价格，加价出售的卖家。 而个人在二手平台，折价转让闲置物品的，则无需缴纳个税。这意味着本轮征税对象，主要是加价黄牛和溢价炒家。")
@@ -47,13 +49,11 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [121 KB — 01.jpg](@/posts/2026-12-09-30754/index.md "老股神的落幕。国会山股神南希佩洛西，于今天上午发表最后一次演讲，她将于 2027 年 1 月 3 日正式卸任，并真正离开国会。 按公开申报估算，她 2023 年靠股市赚了 65.5%，2024 年赚了 70.9%，其中英伟达看涨期权就涨了 273%，2025 年整体收益则是 20%。")
 - [120 KB — 02.jpg](@/posts/2026-12-04-30672/index.md "界面新闻确认，近期闲鱼、转转等出售二手物品，被追加纳税的，普遍对象为高于原物品价格，加价出售的卖家。 而个人在二手平台，折价转让闲置物品的，则无需缴纳个税。这意味着本轮征税对象，主要是加价黄牛和溢价炒家。")
 - [117 KB — 03.jpg](@/posts/2026-12-07-30721/index.md "东航明春复飞冲绳、广岛已排入时刻表 近日，东航计划于2027年3月29日恢复上海浦东直飞冲绳那霸、广岛的两条航线。查阅航班网站 FlyTeam 的时刻表，截至11月25日，两条航线已排好班期：冲绳每周一、四飞，广岛每周一、五飞，各两班。 此前，外交部和中国驻日本使领馆曾多次提醒中国公民“近期避免前往日本”，今年3月26日再次发布提醒。")
-- [115 KB — 02.jpg](@/posts/2026-12-01-30573/index.md "果然，老哥回归后开始向搞他的董事会动手了。Semafor 透露称，英伟达正考虑扩大董事会规模，或撤换部分现有董事成员，以此回应外界对其缺乏内部监督能力的批评。 此前黄仁勋事件发生时，董事会被外界指责，在仓促的情况下，罢免了黄仁勋本人。")
-- [114 KB — 02.jpg](@/posts/2026-12-01-30582/index.md "11 月 19 日财神庙索道挂了，维修。 11 月 26 日天下第一财神庙重新开放被挤爆了，求财神爷拉盘的人太多了。 11 月 30 日 财神庙再次挂球了，财神爷太多了，愿望条堆满了。")
 - [111 KB — 02.jpg](@/posts/2026-12-01-30587/index.md "中国大陆为何迎来了 30 年来最强暖冬❤️ 因为朝鲜🇰🇵金太阳今天早上已经抵达中国了😎 不知道雷霆大沙发带来了没有。")
 
-生成耗时 **12s**。
+生成耗时 **11s**。
 
-最后更新 **2026-12-10 11:48 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/48538769349)
+最后更新 **2026-12-11 04:55 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/48716595195)
 
 
 
