@@ -28,15 +28,15 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**6.2 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**6.3 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
-在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**238 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
+在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**272 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 5.7 MB
-- **文本** 490 KB
-- **其他** 22.4 KB
+- **图片** 5.8 MB
+- **文本** 489 KB
+- **其他** 21.8 KB
 
 最大的文件：
 
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [117 KB — 03.jpg](@/posts/2026-12-07-30721/index.md "东航明春复飞冲绳、广岛已排入时刻表 近日，东航计划于2027年3月29日恢复上海浦东直飞冲绳那霸、广岛的两条航线。查阅航班网站 FlyTeam 的时刻表，截至11月25日，两条航线已排好班期：冲绳每周一、四飞，广岛每周一、五飞，各两班。 此前，外交部和中国驻日本使领馆曾多次提醒中国公民“近期避免前往日本”，今年3月26日再次发布提醒。")
 - [112 KB — 6116060660056658392_1424006340_460001752.jpg](@/posts/2026-12-11-30797/index.md "去年的明天，全国金融系统工作会议召开，也是何副总理出席 跟中央经济工作会议一样，去年还承认问题和风险呢，今年不提了，或者说暗戳戳的、隐晦的提了。 资本市场稳定确实要被当成一项任务来做了。 金融监管要再加强再加强。 仍旧是一切为了稳定，稳定的迎接二十一大。")
 
-生成耗时 **10s**。
+生成耗时 **13s**。
 
-最后更新 **2026-12-11 22:33 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/48889959883)
+最后更新 **2026-12-12 12:42 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/48975384249)
 
 
 
