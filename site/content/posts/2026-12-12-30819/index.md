@@ -12,10 +12,13 @@ id = 30819
 day = "2026-12-12"
 tg_url = "https://t.me/pelosi3/30819"
 og_image = "03.jpg"
+next_id = 30822
+next_title = ""
+next_body = "不搞穷怎么把你们送去跟金正恩拼命"
 prev_id = 30818
 prev_title = ""
 prev_body = ""
-views = 771
+views = 3980
 ids = [30819]
 +++
 
