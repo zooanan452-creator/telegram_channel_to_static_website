@@ -16,7 +16,7 @@ next_body = "【从板块轮动到全面抛售 美股避险逻辑正在失效】
 prev_id = 30799
 prev_title = ""
 prev_body = "财经证实，此次 OpenAI 进入中国，公司并不涉及 ChatGPT 售卖业务，主要为硬件设备找代工和供应厂家，上海公司法定代表人为 OpenAI 副总裁 Stephen Anthony。\n目前已有两家中国公司，在供应链上与 OpenAI 有接触，分别是立讯精密、歌尔股份。"
-views = 4540
+views = 4650
 ids = [30801]
 +++
 

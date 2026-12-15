@@ -17,7 +17,7 @@ next_body = "【OpenAI被曝第四季度营收目标落空 企业产品销售额
 prev_id = 30805
 prev_title = ""
 prev_body = "路透社：万科债券持有人拒绝了延期三年偿付的方案，并批准了新的宽限期"
-views = 5480
+views = 5620
 ids = [30807, 30808]
 +++
 

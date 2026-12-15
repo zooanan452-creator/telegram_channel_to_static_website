@@ -16,7 +16,7 @@ next_body = "中央经济工作会议之后就是各部委的工作会议，来�
 prev_id = 30824
 prev_title = ""
 prev_body = "这下说通了，为何时代周刊突然要把年度人物，颁给 Anthropic 的 Dario Amodei。\n保守派作家 Chadwick Moore，揭露时代周刊的老板，在把 Dario 评为年度人物之前，通过相关基金，向 Anthropic 投了 5000 万美元。\n而那篇夸 Dario 本人既有历史感、又讲道德的杂志封面，其作者拿过一家机构的资助，这家机构的最大出资方，正是 Anthropic 的早期投资人。\n这位作者甚至以前还在时代杂志上，写过批评 Anthropic 对手扎克伯格、Sam Altman 的文章。\n利益关联直接拉满了。"
-views = 4550
+views = 4770
 ids = [30826]
 +++
 
