@@ -16,7 +16,7 @@ next_body = "[民主党即将接管美国国会，共和党内部分歧拖累年
 prev_id = 30888
 prev_title = ""
 prev_body = "2025年的帖子"
-views = 3410
+views = 4140
 ids = [30889]
 +++
 

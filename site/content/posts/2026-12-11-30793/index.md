@@ -17,7 +17,7 @@ next_body = "《时代》年度人物专访披露了Anthropic CEO Amodei在百�
 prev_id = 30792
 prev_title = ""
 prev_body = "警报:GameStop盘后跌幅扩大至 15%，直接导火索是公司刚刚宣布了一项高达 6 亿股的按市价（ATM）股票增发计划。\nGameStop是美散户的情绪龙头股,这个股暴跌,会打击美国散户炒作的多头情绪。\n而且这轮 GameStop暴跌对美股散户情绪的杀伤力，远大于普通财报利空—因为它是“信仰图腾背刺散户信徒”。"
-views = 4460
+views = 4480
 ids = [30793]
 +++
 
