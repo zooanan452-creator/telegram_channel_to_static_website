@@ -16,7 +16,7 @@ next_body = "今晚，特朗普将在海湖庄园举办G20晚宴，受邀企业�
 prev_id = 30873
 prev_title = ""
 prev_body = "美国媒体注意到「王毅突然变成小男孩」。"
-views = 3540
+views = 4080
 ids = [30874]
 +++
 

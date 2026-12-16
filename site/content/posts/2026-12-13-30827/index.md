@@ -16,7 +16,7 @@ next_body = "两个大国首脑的再次会晤。\n白宫官员透露，特朗�
 prev_id = 30826
 prev_title = ""
 prev_body = "美国总统特朗普：俄罗斯总统普京将以视频方式出席G20会议。"
-views = 4800
+views = 4880
 ids = [30827]
 +++
 

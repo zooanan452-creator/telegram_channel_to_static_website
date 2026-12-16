@@ -17,7 +17,7 @@ next_body = "这下说通了，为何时代周刊突然要把年度人物，颁�
 prev_id = 30822
 prev_title = ""
 prev_body = "不搞穷怎么把你们送去跟金正恩拼命"
-views = 4740
+views = 4860
 ids = [30823]
 +++
 
