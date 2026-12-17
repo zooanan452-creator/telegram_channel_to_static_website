@@ -17,7 +17,7 @@ next_body = "中国领导吃的，跟你吃的，根本不是一个菜市场。\
 prev_id = 30913
 prev_title = ""
 prev_body = "北京人民好过么？北京人民一样不好过。"
-views = 4240
+views = 4720
 ids = [30915]
 +++
 
