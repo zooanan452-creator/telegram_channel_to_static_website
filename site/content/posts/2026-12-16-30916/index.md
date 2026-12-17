@@ -16,7 +16,7 @@ next_body = "【特朗普宣布亚马逊和微软加入白宫《超级智能协�
 prev_id = 30915
 prev_title = ""
 prev_body = "勿谓言之不预也"
-views = 4200
+views = 4250
 ids = [30916]
 +++
 
