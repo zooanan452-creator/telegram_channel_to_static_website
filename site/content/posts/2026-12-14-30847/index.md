@@ -16,7 +16,7 @@ next_body = "特朗普在G20峰会期间与沙特国防大臣会晤时表示：�
 prev_id = 30845
 prev_title = ""
 prev_body = "谷爱凌和颜宁还能说话吗？\nvia Frank Lucian"
-views = 4590
+views = 4620
 ids = [30847]
 +++
 

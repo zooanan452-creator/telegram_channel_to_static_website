@@ -13,7 +13,7 @@ tg_url = "https://t.me/pelosi3/30716"
 next_id = 30717
 next_title = ""
 next_body = "【上海市委主要负责同志职务调整】\n日前，中共中央决定：张国清同志兼任上海市委委员、常委、书记。"
-views = 5530
+views = 5540
 ids = [30716]
 +++
 
