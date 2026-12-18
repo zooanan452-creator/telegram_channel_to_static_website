@@ -17,7 +17,7 @@ next_body = "【美媒：加州之后纽约再出手，英伟达面临第二起�
 prev_id = 30897
 prev_title = ""
 prev_body = "甘肃一场地震，撕开中国“共同富裕”的画皮"
-views = 4330
+views = 4380
 ids = [30906]
 +++
 

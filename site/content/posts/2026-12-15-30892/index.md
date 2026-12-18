@@ -16,7 +16,7 @@ next_body = "个人是个人，在习惯了宏大叙事的语境里，个人不�
 prev_id = 30891
 prev_title = ""
 prev_body = ""
-views = 4700
+views = 4730
 ids = [30892]
 +++
 
