@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**7.3 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**7.2 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**311 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
 - **图片** 6.8 MB
-- **文本** 495 KB
+- **文本** 471 KB
 - **其他** 28.1 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [119 KB — 04.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 - [117 KB — 03.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 
-生成耗时 **19s**。
+生成耗时 **20s**。
 
-最后更新 **2026-12-19 11:09 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/50479941160)
+最后更新 **2026-12-19 16:10 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/50509068491)
 
 
 
