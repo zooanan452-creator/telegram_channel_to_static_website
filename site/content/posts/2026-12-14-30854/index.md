@@ -17,7 +17,7 @@ next_body = "中国信通院：11月国内市场手机出货量下降30.7%\n中�
 prev_id = 30853
 prev_title = ""
 prev_body = ""
-views = 4620
+views = 4640
 ids = [30854, 30855]
 +++
 
