@@ -35,7 +35,7 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 按类型：
 
 - **图片** 6.7 MB
-- **文本** 483 KB
+- **文本** 478 KB
 - **其他** 28.1 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [119 KB — 04.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 - [117 KB — 03.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 
-生成耗时 **13s**。
+生成耗时 **19s**。
 
-最后更新 **2026-12-20 02:36 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/50571110870)
+最后更新 **2026-12-20 11:18 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/50618118738)
 
 
 

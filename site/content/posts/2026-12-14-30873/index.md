@@ -17,7 +17,7 @@ next_body = "美股本来是高开,之后跳水翻绿,跳水直接的诱因两�
 prev_id = 30872
 prev_title = ""
 prev_body = ""
-views = 4970
+views = 4990
 ids = [30873]
 +++
 

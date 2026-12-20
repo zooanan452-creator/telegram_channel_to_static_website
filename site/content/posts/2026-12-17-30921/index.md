@@ -16,7 +16,7 @@ next_body = ""
 prev_id = 30920
 prev_title = ""
 prev_body = "原来是从第一个任期一开始就吃到现在的。\n习主席治下只配吃这些？"
-views = 4480
+views = 4560
 ids = [30921]
 +++
 

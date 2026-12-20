@@ -16,7 +16,7 @@ next_body = "这就是为何 Anthropic 口碑越来越差。\n从大模型到 Cl
 prev_id = 30956
 prev_title = ""
 prev_body = ""
-views = 3610
+views = 3880
 ids = [30957]
 +++
 
