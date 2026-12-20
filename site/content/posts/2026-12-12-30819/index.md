@@ -18,7 +18,7 @@ next_body = "不搞穷怎么把你们送去跟金正恩拼命"
 prev_id = 30818
 prev_title = ""
 prev_body = ""
-views = 6060
+views = 6070
 ids = [30819]
 +++
 
