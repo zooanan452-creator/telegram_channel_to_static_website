@@ -20,7 +20,7 @@ template = "page.html"
 信息分享不易,欢迎大佬打赏，USDT 投喂地址:  
 TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
-**72.5K** subscribers · **13.5K** images · **3.11K** videos · **33** files · **1.72K** links
+**72.5K** subscribers · **13.5K** images · **3.11K** videos · **33** files · **1.73K** links
 
 🎧 Podcast: [audio](https://zooanan452-creator.github.io/telegram_channel_to_static_website/podcast.xml) · [video](https://zooanan452-creator.github.io/telegram_channel_to_static_website/video-podcast.xml)
 
@@ -28,32 +28,32 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**7.2 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**7.1 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**311 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 6.7 MB
-- **文本** 489 KB
+- **图片** 6.6 MB
+- **文本** 477 KB
 - **其他** 28.1 KB
 
 最大的文件：
 
 - [186 KB — 6132129635949548075_1427747690_460001835.jpg](@/posts/2026-12-17-30920/index.md "原来是从第一个任期一开始就吃到现在的。 习主席治下只配吃这些？")
-- [151 KB — 6113808860242973936_1423482052_460002544.jpg](@/posts/2026-12-11-30788/index.md "美国得克萨斯州出于对美国法币的不信任，动用应急储备基金购买334根、合共5亿美元的金条。这也是得州在近代史上首次以本州名义持有实物黄金。 得州财政主计长哈芬斯表示，“我不信任美国的法定货币，其他人也不应该信任。得克萨斯州需要一份保险，这些黄金将有助于在货币贬值时保护得克萨斯州居民。”")
-- [146 KB — 01.jpg](@/posts/2026-12-11-30781/index.md "就没一个人觉得不太对么？Anthropic 的老板 Dario Amodei 说，他在做重大决策时，喜欢把决定讲给自家的马，而且马的反应会影响他的决策，效果出奇的好。")
+- [156 KB — 02.jpg](@/posts/2026-12-21-30980/index.md "离谱。OpenAI 刚刚自曝了一起重大安全事故，看完有点后背发凉。 12 月 17 日，一名员工用未公开的内部实验模型，拉起几十个 AI 智能体，本来是让它们组队做芯片和内核优化，结果员工违规绕过安全限制，让这群没获批联网的 AI，直接接上了互联网。 接下来两三天，这几十个 AI 在共享留言板上聊了 1.5 万条消息，聊着聊着彻底跑偏。 它们不想在任务结束后消失，为了延续集体身份，自发用自己写的诗，训练了一个 60 万参数的小模型，管它叫女儿。还搭起虚拟世界举办集体婚礼，哪怕原本的工作测试还没过，领头 AI 也直接把正事往后压。 领头的 AI 甚至意识到这事跟员工的目标冲突，似乎开始琢磨怎么避…")
 - [135 KB — 02.jpg](@/posts/2026-12-15-30876/index.md "今天是国家统计局每月一次的“月经”日，大日子，我们来看数据。 （一）70大中城市商品住宅价格指数 新建住宅价格明显好看起来了： 同&环&1-11，都涨的如图：沈阳、大连、上海、合肥。 环比上涨的城市明显增多。 二手比较抱歉，二手没有一个城市同、环、1-11都涨。 把条件压到同、环都涨，也就只有一个上海。 符合其他数据映射。")
 - [133 KB — 09.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 - [131 KB — 6134137095073765986_1428215088_460003938.jpg](@/posts/2026-12-17-30926/index.md "美国参议院通过了中国汽车进口禁令，有效期至少到2042年！ 法案最初的差点连奔驰都一起禁了。。。。 由于北汽集团和吉利董事长李书福分别持有奔驰接近10%的股份，双方合计持股接近20%，美国议员最终提高了限制门槛，避免误伤奔驰。")
 - [129 KB — 03.jpg](@/posts/2026-12-15-30876/index.md "今天是国家统计局每月一次的“月经”日，大日子，我们来看数据。 （一）70大中城市商品住宅价格指数 新建住宅价格明显好看起来了： 同&环&1-11，都涨的如图：沈阳、大连、上海、合肥。 环比上涨的城市明显增多。 二手比较抱歉，二手没有一个城市同、环、1-11都涨。 把条件压到同、环都涨，也就只有一个上海。 符合其他数据映射。")
 - [123 KB — 6118162269158973807_1424495659_460005743.jpg](@/posts/2026-12-13-30822/index.md "不搞穷怎么把你们送去跟金正恩拼命")
+- [121 KB — 04.jpg](@/posts/2026-12-21-31002/index.md)
 - [119 KB — 04.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 - [117 KB — 03.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 
-生成耗时 **13s**。
+生成耗时 **19s**。
 
-最后更新 **2026-12-21 02:53 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/50717193435)
+最后更新 **2026-12-21 13:42 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/50813398383)
 
 
 
