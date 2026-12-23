@@ -13,10 +13,7 @@ tg_url = "https://t.me/pelosi3/30847"
 next_id = 30848
 next_title = ""
 next_body = "特朗普在G20峰会期间与沙特国防大臣会晤时表示：“他刚刚告诉我，伊朗目前处境非常糟糕，达到了前所未有的程度……我们拭目以待接下来会发生什么。”"
-prev_id = 30845
-prev_title = ""
-prev_body = "谷爱凌和颜宁还能说话吗？\nvia Frank Lucian"
-views = 4970
+views = 4980
 ids = [30847]
 +++
 

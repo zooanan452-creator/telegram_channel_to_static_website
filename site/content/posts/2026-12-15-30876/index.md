@@ -17,7 +17,7 @@ next_body = "1—11月份，社会消费品零售总额460560亿元，同比增�
 prev_id = 30875
 prev_title = ""
 prev_body = "今晚，特朗普将在海湖庄园举办G20晚宴，受邀企业家名单包括：\n-Tesla、SpaceX、xAI掌门人马斯克\n-OpenAI CEO Sam Altman\n-Anthropic CEO Dario Amodei\n-Google CEO Sundar Pichai\n-苹果执行董事长Tim Cook\n-黑石集团CEO苏世民\n-雪佛龙CEO Mike Wirth\n-洛克希德·马丁CEO Jim Taiclet\n英伟达CEO黄仁勋受邀但拒绝出席，\nMeta CEO扎克伯格也未出现在初步名单中。\n马斯克、Altman、Dario三大AI竞争对手罕见齐聚。\n为了这场晚宴，佛罗里达州将关闭约113公里的高速公路。\n晚宴供应蟹肉、菲力牛排和海鲈鱼，意大利著名男高音波切利将现场献唱。"
-views = 4590
+views = 4600
 ids = [30876, 30877, 30878]
 +++
 

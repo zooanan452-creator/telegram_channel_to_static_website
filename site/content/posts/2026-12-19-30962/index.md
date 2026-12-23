@@ -16,7 +16,7 @@ next_body = ""
 prev_id = 30961
 prev_title = ""
 prev_body = "今天中国官方证实了自2015年以来首例致命的MERS冠状病毒病例。又来了。"
-views = 5370
+views = 5420
 ids = [30962]
 +++
 
