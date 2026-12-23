@@ -14,10 +14,7 @@ og_image = "01.jpg"
 next_id = 30836
 next_title = ""
 next_body = "哈尔滨的“病猪”已经流向各地，中国人民有口福了，遍地是病猪肉"
-prev_id = 30832
-prev_title = ""
-prev_body = "长城汽车:收到海外税收政策补贴 41.74 亿元🩷\n经济寒冬送温暖了。"
-views = 5760
+views = 5770
 ids = [30833, 30834, 30835]
 +++
 
