@@ -16,7 +16,7 @@ next_body = "失联是气化了吗"
 prev_id = 31065
 prev_title = ""
 prev_body = ""
-views = 1630
+views = 2930
 ids = [31066]
 +++
 

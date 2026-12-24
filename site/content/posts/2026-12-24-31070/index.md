@@ -10,10 +10,13 @@ days = ["2026-12-24"]
 id = 31070
 day = "2026-12-24"
 tg_url = "https://t.me/pelosi3/31070"
+next_id = 31071
+next_title = ""
+next_body = "据华尔街日报援引消息人士报道，美国国务卿鲁比奥敦促美国总统特朗普在对古巴问题上保持耐心，采取“长期博弈”的策略。"
 prev_id = 31069
 prev_title = ""
 prev_body = ""
-views = 850
+views = 2660
 ids = [31070]
 +++
 

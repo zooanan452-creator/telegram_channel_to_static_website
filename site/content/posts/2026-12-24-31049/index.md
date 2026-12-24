@@ -16,7 +16,7 @@ next_body = "明摆着美国新的芯片法案即将成为法律，今天中共�
 prev_id = 31048
 prev_title = ""
 prev_body = ""
-views = 3040
+views = 3590
 ids = [31049]
 +++
 

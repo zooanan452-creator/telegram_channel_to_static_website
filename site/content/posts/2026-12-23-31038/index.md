@@ -16,7 +16,7 @@ next_body = "从 9 万暴涨到 26 万，全球正陷入一猴难求。\n随着 
 prev_id = 31037
 prev_title = ""
 prev_body = "今天标普全球评级（S&P Global Ratings）将英伟达（Nvidia）的长期信用评级下调一个等级，从「AA」降至「AA-」，并维持负面展望（Negative Outlook）。短期信用与商业票据评级则维持在「A-1+」。"
-views = 4490
+views = 4640
 ids = [31038]
 +++
 
