@@ -14,10 +14,7 @@ og_image = "01.jpg"
 next_id = 30872
 next_title = ""
 next_body = ""
-prev_id = 30869
-prev_title = ""
-prev_body = "【据悉黄仁勋将参加特朗普的晚宴】\n知情人士透露，英伟达(NVDA.O)CEO黄仁勋计划在周一G20峰会期间出席特朗普的晚宴。此前另有媒体消息称，黄仁勋受邀但不会参加。"
-views = 5360
+views = 5380
 ids = [30870, 30871]
 +++
 
