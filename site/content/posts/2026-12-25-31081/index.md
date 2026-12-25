@@ -17,7 +17,7 @@ next_body = "芯片法案的悬念基本落地了，前面推演的元旦夜突�
 prev_id = 31080
 prev_title = ""
 prev_body = "黄仁勋：英伟达将转型为前沿AI模型公司\n英伟达CEO黄仁勋在播客节目《No Priors》采访中表示，英伟达将成为一家前沿AI模型公司，并在语言模型、物理AI、机器人技术和生物学等领域推进模型研发。\n黄仁勋表示，英伟达将与Mistral、Perplexity和Cognition等合作伙伴共同开发基础模型，由合作方进行微调和强化学习，以构建专业化模型。\n他介绍，英伟达目前拥有Nemotron、Cosmos、Groot、Alpamayo和BioNeMo五条开放模型产品线，分别面向语言、物理AI、人形机器人、自动驾驶和生物学领域，并计划进一步提升语言模型能力。"
-views = 2000
+views = 3050
 ids = [31081]
 +++
 

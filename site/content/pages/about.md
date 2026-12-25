@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**7.1 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**7.3 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**311 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 6.6 MB
-- **文本** 522 KB
+- **图片** 6.8 MB
+- **文本** 518 KB
 - **其他** 22.3 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [121 KB — 01.jpg](@/posts/2026-12-25-31083/index.md "曾经以“炒房团”闻名全国的温州，如今二手房价跌回20年前，连续44个月下跌 12月15日，国家统计局公布11月份全国70个大中城市房价数据。 据历年房价指数测算，浙江温州二手房价格已跌至2006年初以下，较2011年2月的历史最高点下跌38.1%，跌幅位居70个城市第二，仅次于黑龙江牡丹江。 即便与上一轮楼市低谷的2015年3月相比，如今温州二手房价格仍低了7.7%。 2011年，温州房价一度超过北京、上海。此后经历两轮大跌，15年来再未回到当年的最高点。")
 - [119 KB — 04.jpg](@/posts/2026-12-16-30897/index.md "甘肃一场地震，撕开中国“共同富裕”的画皮")
 
-生成耗时 **17s**。
+生成耗时 **11s**。
 
-最后更新 **2026-12-25 12:45 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/51787004636)
+最后更新 **2026-12-25 22:16 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/51855955054)
 
 
 
