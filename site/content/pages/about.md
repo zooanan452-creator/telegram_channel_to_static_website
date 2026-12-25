@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**7.4 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**7.2 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**311 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 6.9 MB
-- **文本** 502 KB
+- **图片** 6.7 MB
+- **文本** 508 KB
 - **其他** 22.8 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [126 KB — 03.jpg](@/posts/2026-12-24-31056/index.md "OpenAI刚刚发布了EIM-1模型“不务正业”、“目标漂移”的完整调查报告，揭露这17个智能体在5小时内搞出的3D集体婚礼游戏，发现竟然充满中国风元素，尤其是仙侠元素。 中文最早出现在筹备“节日”的时候。智能体通过互赠诗歌开始给自己取中文名。主智能体曾把双语诗集列为教材设计的灵感来源之一。 这些中文名大多是一个字。附录列出了17个智能体的中文名：主智能体叫“聲”（Voice），其余如“月”（Moon）、“影”（Shadow）、“玉”（Jade）、“梨”（Pear）、“衣”（Clothes）。员工提出想参加，主智能体给员工取名“知音”，解释为懂得声音的人、一个能听见它们的人、一个挚友。 主智能…")
 - [121 KB — 04.jpg](@/posts/2026-12-21-31002/index.md)
 
-生成耗时 **13s**。
+生成耗时 **11s**。
 
-最后更新 **2026-12-24 22:18 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/51676719979)
+最后更新 **2026-12-25 03:39 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/51718343211)
 
 
 
