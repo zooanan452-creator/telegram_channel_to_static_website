@@ -16,7 +16,7 @@ next_body = "【美古紧张局势升温之际 美军军舰现身古巴附近海
 prev_id = 31088
 prev_title = ""
 prev_body = ""
-views = 2780
+views = 3870
 ids = [31090, 31091]
 +++
 
