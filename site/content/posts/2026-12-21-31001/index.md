@@ -16,7 +16,7 @@ next_body = ""
 prev_id = 30996
 prev_title = ""
 prev_body = "论日本人的商业头脑"
-views = 4570
+views = 4590
 ids = [31001]
 +++
 
