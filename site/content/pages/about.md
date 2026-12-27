@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**6.5 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**6.6 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**311 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
 - **图片** 6.0 MB
-- **文本** 538 KB
+- **文本** 542 KB
 - **其他** 22.3 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [120 KB — 01.jpg](@/posts/2026-12-27-31102/index.md "哪吒汽车拖欠3000余名职工工资，职工债权达4.6亿元，大批职工聚集政府附近维权 12月26日，浙江嘉兴。据网友反映，因合众新能源汽车股份有限公司（哪吒汽车）拖欠工资，大批职工聚集在桐乡市政府附近维权。 据维权职工透露，该公司有国资参股，自2024年9月至2025年3月，累计拖欠3000余名职工工资，职工债权合计约4.6亿元。 公司进入破产程序后，今年9月召开了第三次债权人会议。此后，破产管理人被指失联，职工多次联系无果，至今未见工资清偿方案及具体时间安排。 职工要求相关部门介入，督促破产管理人履职，公开资产处置进展及工资清偿方案，优先保障职工工资发放。")
 - [116 KB — 01.jpg](@/posts/2026-12-17-30933/index.md "苹果中国晚间新增公告，全面收紧切区规则！ 海外账户切到中国大陆，必须绑定 +86 手机号验证，且切完后 90 天内不能再换区。 而从明年 1 月 21 日起，从中国大陆切到海外地区后，也必须等满 90 天才能切回国区，期间找客服也无法解决切区冻结问题。")
 
-生成耗时 **12s**。
+生成耗时 **11s**。
 
-最后更新 **2026-12-27 12:16 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/52106893635)
+最后更新 **2026-12-27 21:39 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/52175260490)
 
 
 
