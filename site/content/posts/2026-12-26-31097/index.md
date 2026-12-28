@@ -16,7 +16,7 @@ next_body = "历史，简直就是无数个镜子，总有一面照出你自己�
 prev_id = 31096
 prev_title = ""
 prev_body = "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源\n近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。\n此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（IT之家）"
-views = 4520
+views = 4860
 ids = [31097]
 +++
 
