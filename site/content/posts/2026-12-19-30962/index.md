@@ -13,9 +13,6 @@ tg_url = "https://t.me/pelosi3/30962"
 next_id = 30963
 next_title = ""
 next_body = ""
-prev_id = 30961
-prev_title = ""
-prev_body = "今天中国官方证实了自2015年以来首例致命的MERS冠状病毒病例。又来了。"
 views = 5730
 ids = [30962]
 +++
