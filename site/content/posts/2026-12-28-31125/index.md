@@ -16,7 +16,7 @@ next_body = ""
 prev_id = 31124
 prev_title = ""
 prev_body = "The U.S. military has launched precision strikes against Cuba.\n美国对古巴发起军事行动。"
-views = 3070
+views = 3670
 ids = [31125]
 +++
 
