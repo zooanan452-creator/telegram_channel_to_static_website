@@ -20,7 +20,7 @@ template = "page.html"
 信息分享不易,欢迎大佬打赏，USDT 投喂地址:  
 TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
-**72.4K** subscribers · **13.5K** images · **3.11K** videos · **33** files · **1.73K** links
+**72.4K** subscribers · **13.6K** images · **3.11K** videos · **33** files · **1.73K** links
 
 🎧 Podcast: [audio](https://zooanan452-creator.github.io/telegram_channel_to_static_website/podcast.xml) · [video](https://zooanan452-creator.github.io/telegram_channel_to_static_website/video-podcast.xml)
 
@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**8.1 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**8.8 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
-在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**311 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
+在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**313 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
-- **图片** 7.7 MB
-- **文本** 451 KB
+- **图片** 8.4 MB
+- **文本** 428 KB
 - **其他** 21.8 KB
 
 最大的文件：
@@ -44,16 +44,16 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [190 KB — 6170021903314129659_1436570171_460002043.jpg](@/posts/2026-12-29-31159/index.md "大空头 Michael Burry 认为，AI泡沫已经破裂，但现在还不是大举做空的时候。 他在《纽约客》最新专访中表示，AI股票仍有可能反弹至前期高点，再创新高。他打算进一步做空，但还在等待时机。 目前，他已经重新做空Palantir，但尚未建立其他AI股票的空头仓位。")
 - [184 KB — 6165864456575980618_1435602190_460002378.jpg](@/posts/2026-12-28-31120/index.md "OpenAI 的老板 Sam Altman，早在 2016 年就亲口承认，自己备了枪、黄金、碘化钾、抗生素、电池、水和军队用的防毒面具。 原因是为了防 AI 随时攻击人类或核战争。。 然后在 23 到 26 年期间，分别给房屋加装了太阳能、备用发电机、水箱和燃气储罐。")
 - [163 KB — 02.jpg](@/posts/2026-12-23-31039/index.md "从 9 万暴涨到 26 万，全球正陷入一猴难求。 随着 AI 制药和创新药研发加速，用来做临床前实验的猴子，彻底告急了。 通常一款新药在上人体临床前，按规定必须先做动物安全性评价，其中最核心的就是食蟹猴。因为它的基因、免疫和代谢系统，跟人类高度接近，很多毒理和药代测试绕不开它。 药企一般把这些实验，外包给专门的公司做，而随着这两年创新药出海和 AI 制药都在提速，用于新药研发的实验猴需求也跟着井喷。 但供给端却出现了比较大的问题，合格的实验食蟹猴，通常要养到 3 到 5 岁才能上实验，母猴繁育周期又长，产能短期扩不出来。 结果就是猴价两年涨了近两倍，最新的市场报价已经喊到 25 到 26 万元…")
-- [156 KB — 02.jpg](@/posts/2026-12-21-30980/index.md "离谱。OpenAI 刚刚自曝了一起重大安全事故，看完有点后背发凉。 12 月 17 日，一名员工用未公开的内部实验模型，拉起几十个 AI 智能体，本来是让它们组队做芯片和内核优化，结果员工违规绕过安全限制，让这群没获批联网的 AI，直接接上了互联网。 接下来两三天，这几十个 AI 在共享留言板上聊了 1.5 万条消息，聊着聊着彻底跑偏。 它们不想在任务结束后消失，为了延续集体身份，自发用自己写的诗，训练了一个 60 万参数的小模型，管它叫女儿。还搭起虚拟世界举办集体婚礼，哪怕原本的工作测试还没过，领头 AI 也直接把正事往后压。 领头的 AI 甚至意识到这事跟员工的目标冲突，似乎开始琢磨怎么避…")
 - [154 KB — 02.jpg](@/posts/2026-12-28-31139/index.md "新加坡警察部队表示，Megaspeed International今日被正式起诉，面临两项刑事指控，其中涉及576台搭载英伟达芯片的服务器，总价值约1.6184亿美元。 Megaspeed涉嫌与新加坡企业Aperia International合谋，将服务器非法转移给Superphi。 目前新加坡方面已有5名个人、7家公司因这起案件被起诉。")
 - [145 KB — 6149903907132478418_1431886085_460002258.jpg](@/posts/2026-12-22-31024/index.md "卧槽，京东真给出手把追觅给救了。 京东刚刚发文，官宣向追觅注资救场，直言希望能帮背后的上万员工、数千家供应商和地方国资一起渡过难关。 几十亿的盘子稳住了。")
 - [144 KB — 01.jpg](@/posts/2026-12-28-31139/index.md "新加坡警察部队表示，Megaspeed International今日被正式起诉，面临两项刑事指控，其中涉及576台搭载英伟达芯片的服务器，总价值约1.6184亿美元。 Megaspeed涉嫌与新加坡企业Aperia International合谋，将服务器非法转移给Superphi。 目前新加坡方面已有5名个人、7家公司因这起案件被起诉。")
+- [132 KB — 02.jpg](@/posts/2026-12-30-31184/index.md "鸿茅药酒迎来了民意的狂潮。 淘宝搜不到鸿茅药酒，抖音商城搜不到鸿茅药酒。 唯一一家鸿茅药酒专卖店下架所有商品，且删除所有评论并关闭评论。 这就是民意，这就是人性，不要觉得自己有点儿权了，有点儿钱了，就误以为自己掌握了什么真理。 人性会弄死你的。你有本事就别上架，上架就能买了再退。 你如果能憋一个月两个月不上架，库存和现金流一样能耗死你。 改名儿吧，改名儿是最好的办法了。")
 - [129 KB — 6170021903314129560_1436570171_460001944.jpg](@/posts/2026-12-29-31152/index.md "美国商务部对进口自中国的活页文件夹反倾销案发起反规避调查，审查使用中国产纸板在马来西亚和泰国加工完成的活页文件夹是否规避了美国对中国涉案产品现行的反倾销措施。")
 - [128 KB — 6170021903314129517_1436570171_460001901.jpg](@/posts/2026-12-29-31149/index.md "美国将长鑫存储移出军事企业清单。 美国国防部发布公告，将中国的半导体公司长鑫科技移出“中国军事企业”名单。美国国防部还称，移除长鑫之后，不妨碍美国国防部今后依据其他或补充理由将该公司重新列入名单。")
 
-生成耗时 **9s**。
+生成耗时 **15s**。
 
-最后更新 **2026-12-30 03:56 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/52674671911)
+最后更新 **2026-12-30 13:18 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/52757887349)
 
 
 
