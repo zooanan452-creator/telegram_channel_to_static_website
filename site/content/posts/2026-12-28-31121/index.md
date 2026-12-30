@@ -16,7 +16,7 @@ next_body = "Anthropic 员工 Michael Graczyk，之前发的一条回复被网�
 prev_id = 31120
 prev_title = ""
 prev_body = "OpenAI 的老板 Sam Altman，早在 2016 年就亲口承认，自己备了枪、黄金、碘化钾、抗生素、电池、水和军队用的防毒面具。\n原因是为了防 AI 随时攻击人类或核战争。。\n然后在 23 到 26 年期间，分别给房屋加装了太阳能、备用发电机、水箱和燃气储罐。"
-views = 4580
+views = 4640
 ids = [31121]
 +++
 
