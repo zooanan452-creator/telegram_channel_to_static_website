@@ -16,7 +16,7 @@ next_body = "【特朗普称美军已打击古巴军事设施，警告将采取�
 prev_id = 31122
 prev_title = ""
 prev_body = "Anthropic 员工 Michael Graczyk，之前发的一条回复被网友扒出，现已被本人删除。起因是数学教授 Daniel Litt 质疑 Claude 的条款，暗示这是某些特定情况下，AI 可以自主杀人。\n结果这名 Ant 员工直接回复称，他认为 Claude 在某些情况下就应被允许杀人，理由和警察可以配枪一样。。"
-views = 4460
+views = 4500
 ids = [31124]
 +++
 

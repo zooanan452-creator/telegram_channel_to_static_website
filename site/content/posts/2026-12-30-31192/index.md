@@ -15,7 +15,7 @@ next_body = "办过韩国签证的，信息裸奔了。\n韩联社确认，旗�
 prev_id = 31191
 prev_title = ""
 prev_body = ""
-views = 3250
+views = 3810
 ids = [31192]
 +++
 

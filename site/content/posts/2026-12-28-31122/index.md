@@ -17,7 +17,7 @@ next_body = "The U.S. military has launched precision strikes against Cuba.\n美
 prev_id = 31121
 prev_title = ""
 prev_body = "特朗普炮轰美联储“摧毁美国财富”，是美国“最危险的敌人”！\n特朗普再度向美联储发难，称美联储而非俄罗斯才是美国“最大、最危险的敌人”，指责其维持高利率、摧毁美国财富，并阻碍经济增长。他要求美国利率降至全球最低。"
-views = 4560
+views = 4610
 ids = [31122, 31123]
 +++
 

@@ -16,7 +16,7 @@ next_body = "🚨 SpaceX（$SPCX）盘中跌2%，触及日内低点。\n消息�
 prev_id = 31196
 prev_title = ""
 prev_body = ""
-views = 3390
+views = 4010
 ids = [31197]
 +++
 
