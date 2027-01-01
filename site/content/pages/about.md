@@ -28,14 +28,14 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 
 
 
-在 git 仓库中：**8.6 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
+在 git 仓库中：**8.5 MB**，为 [GitHub Pages 1 GB 限额](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#usage-limits) 的 **1%**。
 
 在 [GitHub Releases](https://github.com/zooanan452-creator/telegram_channel_to_static_website/releases) 中：**313 MB** 媒体文件 — 位于 git 之外，因此不计入限额。
 
 按类型：
 
 - **图片** 8.1 MB
-- **文本** 457 KB
+- **文本** 445 KB
 - **其他** 22.4 KB
 
 最大的文件：
@@ -51,9 +51,9 @@ TLKcoid5nLHViVfG1HvsArauWFdv2hXDeu
 - [129 KB — 6170021903314129560_1436570171_460001944.jpg](@/posts/2026-12-29-31152/index.md "美国商务部对进口自中国的活页文件夹反倾销案发起反规避调查，审查使用中国产纸板在马来西亚和泰国加工完成的活页文件夹是否规避了美国对中国涉案产品现行的反倾销措施。")
 - [128 KB — 6170021903314129517_1436570171_460001901.jpg](@/posts/2026-12-29-31149/index.md "美国将长鑫存储移出军事企业清单。 美国国防部发布公告，将中国的半导体公司长鑫科技移出“中国军事企业”名单。美国国防部还称，移除长鑫之后，不妨碍美国国防部今后依据其他或补充理由将该公司重新列入名单。")
 
-生成耗时 **11s**。
+生成耗时 **12s**。
 
-最后更新 **2027-01-01 14:04 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/53148876942)
+最后更新 **2027-01-01 22:59 UTC** · [构建日志](https://github.com/zooanan452-creator/telegram_channel_to_static_website/actions/runs/53212772890)
 
 
 
