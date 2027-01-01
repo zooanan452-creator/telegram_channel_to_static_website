@@ -15,7 +15,7 @@ next_body = ""
 prev_id = 31190
 prev_title = ""
 prev_body = "网友投稿：12月30日凌晨1点多，在北京下楼扔垃圾时，看到一名女子在垃圾车旁捡东西吃。"
-views = 4080
+views = 4310
 ids = [31191]
 +++
 

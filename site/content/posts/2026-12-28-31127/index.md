@@ -16,7 +16,7 @@ next_body = "如果觉得自己压力大的时候，\n想想现在的杭州市�
 prev_id = 31126
 prev_title = ""
 prev_body = ""
-views = 4520
+views = 4570
 ids = [31127]
 +++
 

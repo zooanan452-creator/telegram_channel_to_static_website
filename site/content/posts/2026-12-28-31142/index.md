@@ -16,7 +16,7 @@ next_body = "路透爆料称，中国三家国有银行，工行、农行、建�
 prev_id = 31139
 prev_title = ""
 prev_body = "新加坡警察部队表示，Megaspeed International今日被正式起诉，面临两项刑事指控，其中涉及576台搭载英伟达芯片的服务器，总价值约1.6184亿美元。\nMegaspeed涉嫌与新加坡企业Aperia International合谋，将服务器非法转移给Superphi。\n目前新加坡方面已有5名个人、7家公司因这起案件被起诉。"
-views = 5120
+views = 5180
 ids = [31142]
 +++
 
