@@ -16,7 +16,7 @@ next_body = "鸿茅药酒迎来了民意的狂潮。\n淘宝搜不到鸿茅药�
 prev_id = 31182
 prev_title = ""
 prev_body = "昨天Tesla宣布FSD落地瑞典和沙特阿拉伯以后，今天再增加两个亚洲国家马来西亚和泰国，Tesla FSD的全球扩张在加速。"
-views = 4350
+views = 4470
 ids = [31183]
 +++
 

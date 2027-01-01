@@ -17,7 +17,7 @@ next_body = "据CNN：在被问及能否在不派遣地面部队的情况下结�
 prev_id = 31215
 prev_title = ""
 prev_body = ""
-views = 956
+views = 2630
 ids = [31216, 31217]
 +++
 
