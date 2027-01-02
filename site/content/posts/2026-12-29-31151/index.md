@@ -16,7 +16,7 @@ next_body = "美国商务部对进口自中国的活页文件夹反倾销案发�
 prev_id = 31150
 prev_title = ""
 prev_body = "Tesla在同一天宣布两个好消息：\nFSD落地瑞典开始正式推送，瑞典成为FSD(TAD)在欧洲落地的第15个国家；\nFSD即将落地中东首个市场沙特阿拉伯。"
-views = 4380
+views = 4400
 ids = [31151]
 +++
 
