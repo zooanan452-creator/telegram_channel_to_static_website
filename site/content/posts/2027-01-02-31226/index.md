@@ -16,7 +16,7 @@ next_body = "最新局势：停火三个多月后战火重燃，军事行动或�
 prev_id = 31224
 prev_title = ""
 prev_body = "Anthropic 被冲了。美国加州北区联邦法院，过去几天已收到三起针对 Anthropic 的集体诉讼，原告在起诉书里，将 Claude 相关程序定性为间谍软件。\n其中一起诉讼，主张覆盖 12 月 15 日以来全美所有 Claude 的 Pro、Max 和 Ultra 付费用户，要求损害和惩罚性赔偿，并退款。"
-views = 1190
+views = 2660
 ids = [31226]
 +++
 

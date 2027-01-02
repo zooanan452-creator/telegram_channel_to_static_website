@@ -16,7 +16,7 @@ next_body = "Anthropic 被冲了。美国加州北区联邦法院，过去几天
 prev_id = 31222
 prev_title = ""
 prev_body = ""
-views = 3400
+views = 4120
 ids = [31223]
 +++
 

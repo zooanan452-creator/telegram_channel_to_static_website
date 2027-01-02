@@ -17,7 +17,7 @@ next_body = "英国议员称前首相被习主席骗了，英国议会拒绝邀�
 prev_id = 31176
 prev_title = ""
 prev_body = ""
-views = 3960
+views = 4040
 ids = [31177, 31178]
 +++
 

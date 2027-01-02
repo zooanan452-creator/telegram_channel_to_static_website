@@ -16,7 +16,7 @@ next_body = "美军中央司令部证实，这次对伊朗新一轮战争，动�
 prev_id = 31234
 prev_title = ""
 prev_body = "🚨 突发消息：除了伊朗最高领袖穆杰塔巴·哈梅内伊之外，伊朗另外四名最高级别官员的住所成为今晚空袭的目标。\n名单如下：\n第一副总统：穆罕默德·礼萨·阿雷夫（Mohammad Reza Aref）\n议会议长：穆罕默德·巴盖尔·卡利巴夫（Mohammad Bagher Ghalibaf）\n司法总监：吴拉姆·侯赛因·穆赫辛尼·埃杰伊（Gholam-Hossein Mohseni-Eje’i）\n内政部长：埃斯坎达尔·莫梅尼（Eskandar Momeni）"
-views = 1050
+views = 2640
 ids = [31235]
 +++
 

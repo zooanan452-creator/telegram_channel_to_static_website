@@ -16,7 +16,7 @@ next_body = ""
 prev_id = 31230
 prev_title = ""
 prev_body = ""
-views = 1030
+views = 2550
 ids = [31232]
 +++
 

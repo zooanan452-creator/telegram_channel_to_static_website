@@ -10,10 +10,13 @@ days = ["2027-01-02"]
 id = 31240
 day = "2027-01-02"
 tg_url = "https://t.me/pelosi3/31240"
+next_id = 31241
+next_title = ""
+next_body = ""
 prev_id = 31239
 prev_title = ""
 prev_body = "据AXIOS网站：白宫发布了特朗普总统关于伊朗的第一批新解密文件。一位美国官员表示：“未来几天将公开发布更多文件。”"
-views = 488
+views = 2620
 ids = [31240]
 +++
 
